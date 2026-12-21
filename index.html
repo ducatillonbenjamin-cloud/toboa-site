@@ -1,23 +1,101 @@
 <!DOCTYPE html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Toboa – jeux et applis</title><style>*{box-sizing:border-box}body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#2b2420;background:#fbf7f1}
-a{color:#b5542b}header{background:#2b2420;color:#fbf7f1;padding:18px 20px}header a{color:#fbf7f1;text-decoration:none;font-weight:800;font-size:22px;letter-spacing:.5px}
-header span{opacity:.7;font-size:14px;margin-left:10px}main{max-width:820px;margin:0 auto;padding:28px 20px 60px}
-h1{font-size:30px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.6em 0 .4em}table{border-collapse:collapse;width:100%;font-size:15px}
-td,th{border:1px solid #e2d8cc;padding:8px;text-align:left;vertical-align:top}th{background:#f1e8dc}
-.apps{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}.app{background:#fff;border:1px solid #eadfd2;border-radius:14px;padding:18px}
-.app h3{margin:0 0 6px}.app p{margin:0 0 10px;font-size:15px}.app a{display:inline-block;margin-right:12px;font-size:14px}
-footer{border-top:1px solid #e2d8cc;padding:20px;text-align:center;font-size:14px;color:#6b5f55}</style></head>
-<body><header><a href="./">Toboa</a><span>Jeux et applis</span></header>
-<main><h1>Toboa : des petits jeux tout doux</h1>
-<p>Toboa crée des jeux mobiles calmes et sans stress, à jouer quelques minutes ou toute une soirée.</p>
-<h2>Nos jeux</h2>
-<div class="apps">
-<div class="app"><h3>Ma Brocante – Trésors anciens</h3><p>Reprenez la vieille brocante de tante Huguette : chinez, restaurez et revendez des objets d'autrefois.</p>
-<a href="ma-brocante/confidentialite.html">Confidentialité</a></div>
-<div class="app"><h3>Vis &amp; Moustaches</h3><p>Un jeu de réflexion avec des vis, des écrous… et des chats.</p>
-<a href="vis-et-moustaches/confidentialite.html">Confidentialité</a><a href="vis-et-moustaches/conditions.html">Conditions d'utilisation</a></div>
-</div>
-<h2>Contact</h2><p>Une question, un souci dans un jeu ? Écrivez-nous : <a href="mailto:toboa.pro@outlook.fr">toboa.pro@outlook.fr</a></p></main>
-<footer>Toboa · Benjamin Ducatillon EI · <a href="mentions-legales.html">Mentions légales</a> · <a href="mailto:toboa.pro@outlook.fr">toboa.pro@outlook.fr</a></footer>
-</body></html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Toboa – jeux mobiles faits avec soin</title>
+<meta name="description" content="Toboa crée des jeux mobiles calmes autour des beaux objets : Ma Brocante et Atelier Doré.">
+<meta name="theme-color" content="#DDBD6C">
+<link rel="preload" href="/fonts/cormorant-garamond-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="/assets/atelier-dore-icone.png">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="/">Toboa</a>
+  <nav class="nav" aria-label="Navigation principale"><a href="#jeux">Nos jeux</a><a class="opt" href="#studio">Le studio</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>Toboa</h1>
+    <p class="lede">Des jeux mobiles pour les amoureux des beaux objets.</p>
+    <p>Chiner une lampe à pétrole, dévisser une locomotive pièce par pièce : nos jeux se jouent sans chrono, quelques minutes ou toute une soirée.</p>
+    <div class="btns"><a class="btn" href="#jeux">Découvrir nos jeux</a></div>
+  </div>
+  <div>
+    <div class="vitrine">
+      <figure class="piece"><div class="cadre"><img src="/assets/ma-brocante-ecran.jpg" alt="Écran d'accueil de Ma Brocante : la boutique de tante Huguette" width="540" height="960"></div><figcaption class="cartel">Ma Brocante</figcaption></figure>
+      <figure class="piece"><div class="cadre"><img src="/assets/atelier-dore-ecran.jpg" alt="Atelier Doré : une locomotive à vapeur à dévisser sous une verrière de gare" width="540" height="960"></div><figcaption class="cartel">Atelier Doré</figcaption></figure>
+    </div>
+    <div class="etagere" aria-hidden="true"></div>
+  </div>
+</div></section>
+
+<section class="jeux" id="jeux"><div class="wrap">
+  <div class="intro">
+    <h2>Nos jeux</h2>
+    <p>Chaque jeu tourne autour d'objets que l'on prend le temps de regarder. Gratuits, jouables d'une main, pensés pour tous les âges.</p>
+  </div>
+
+  <article class="jeu" id="ma-brocante">
+    <div class="visuels">
+      <img src="/assets/ma-brocante-ecran.jpg" alt="Ma Brocante, écran titre" width="540" height="960" loading="lazy">
+      <img src="/assets/ma-brocante-cabinet.jpg" alt="Ma Brocante, le cabinet des curiosités à compléter" width="540" height="960" loading="lazy">
+    </div>
+    <div>
+      <div class="titre-jeu"><img src="/assets/ma-brocante-icone.png" alt="" width="72" height="72"><h3>Ma Brocante</h3></div>
+      <p>Tante Huguette vous a légué sa vieille brocante de Saint-Chinon-sur-Lys, fermée depuis 1987, avec son chat Moustache et quelques dettes. Chinez au grenier et à la cave, restaurez des objets d'autrefois, devinez à quoi ils servaient et remettez la boutique à flot.</p>
+      <dl class="fiche">
+        <dt>Genre</dt><dd>Gestion douce et restauration d'objets</dd>
+        <dt>Pour qui</dt><dd>Tous les âges, gestes simples</dd>
+        <dt>Disponibilité</dt><dd>Android, gratuit</dd>
+      </dl>
+      <div class="btns">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.toboa.mabrocante">Voir sur Google Play</a>
+        <a class="btn ghost" href="/ma-brocante/confidentialite.html">Confidentialité</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="jeu inverse" id="atelier-dore">
+    <div class="visuels">
+      <img src="/assets/atelier-dore-ecran.jpg" alt="Atelier Doré, locomotive en 3D" width="540" height="960" loading="lazy">
+      <img src="/assets/atelier-dore-roulotte.jpg" alt="Atelier Doré, roulotte dans un champ de lavande" width="540" height="960" loading="lazy">
+    </div>
+    <div>
+      <div class="titre-jeu"><img src="/assets/atelier-dore-icone.png" alt="" width="72" height="72"><h3>Atelier Doré</h3></div>
+      <p>Un puzzle de vis en 3D. Locomotive à vapeur, juke-box, montgolfière, carrousel : quarante objets d'époque en bois verni, laiton et cuir, à démonter vis après vis dans des décors qui leur ressemblent.</p>
+      <dl class="fiche">
+        <dt>Genre</dt><dd>Réflexion, puzzle de vis en 3D</dd>
+        <dt>Contenu</dt><dd>40 objets, 28 décors, un cadeau chaque jour</dd>
+        <dt>Disponibilité</dt><dd>Bientôt sur Google Play</dd>
+      </dl>
+      <div class="btns">
+        <a class="btn ghost" href="/atelier-dore/confidentialite.html">Confidentialité</a>
+      </div>
+    </div>
+  </article>
+</div></section>
+
+<section class="studio" id="studio"><div class="wrap">
+  <div>
+    <h2>Le studio</h2>
+    <p>Toboa est un petit studio indépendant installé en France. Nous dessinons des jeux que l'on peut lancer dans le bus comme dans un fauteuil : pas de minuteur qui presse, pas de compte à créer.</p>
+    <p>Nos jeux ne vendent aucune donnée. Chaque jeu a sa page de confidentialité qui explique simplement ce qui reste sur votre téléphone et ce qui n'y reste pas.</p>
+  </div>
+  <div class="contact" id="contact">
+    <h3>Une question, un souci dans un jeu ?</h3>
+    <p>Écrivez-nous, nous répondons personnellement.</p>
+    <p><a class="mail" href="mailto:toboa.pro@outlook.fr">toboa.pro@outlook.fr</a></p>
+  </div>
+</div></section>
+</main>
+
+<footer class="pied"><div class="wrap">
+  <span>Toboa, nom commercial de Benjamin Ducatillon EI</span>
+  <span><a href="/mentions-legales.html">Mentions légales</a></span>
+</div></footer>
+</body>
+</html>
